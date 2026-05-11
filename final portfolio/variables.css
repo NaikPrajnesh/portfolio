@@ -1,0 +1,66 @@
+:root {
+
+  --bg: #050816;
+  --bg-secondary: #0f172a;
+
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+
+  --primary: #00f5ff;
+  --accent: #7c3aed;
+
+  --border: rgba(255,255,255,0.08);
+
+  --card: rgba(255,255,255,0.04);
+
+  --shadow-sm: 0 4px 20px rgba(0,0,0,0.25);
+
+  --shadow-md: 0 10px 35px rgba(0,0,0,0.35);
+
+  --shadow-lg: 0 20px 60px rgba(0,0,0,0.45);
+
+  --glow: 0 0 25px rgba(0,245,255,0.35);
+
+  --space-xs: 4px;
+  --space-sm: 10px;
+  --space-md: 18px;
+  --space-lg: 28px;
+  --space-xl: 48px;
+
+  --radius-sm: 10px;
+  --radius: 18px;
+  --radius-lg: 30px;
+
+  --transition-fast: all 0.2s ease;
+
+  --transition: all 0.35s ease;
+
+  --transition-slow: all 0.5s ease;
+}
+
+[data-theme="light"] {
+
+  --bg: #f8fafc;
+
+  --bg-secondary: #e2e8f0;
+
+  --text: #0f172a;
+
+  --text-muted: #475569;
+
+  --primary: #2563eb;
+
+  --accent: #7c3aed;
+
+  --border: rgba(15,23,42,0.08);
+
+  --card: rgba(255,255,255,0.7);
+
+  --shadow-sm: 0 4px 15px rgba(0,0,0,0.08);
+
+  --shadow-md: 0 10px 25px rgba(0,0,0,0.12);
+
+  --shadow-lg: 0 20px 40px rgba(0,0,0,0.18);
+
+  --glow: 0 0 18px rgba(37,99,235,0.2);
+}
